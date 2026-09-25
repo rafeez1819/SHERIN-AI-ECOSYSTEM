@@ -12,10 +12,10 @@
 
 ## What Is Sherin?
 
-Sherin (Secure and Hashed Emotional Real-Time Intelligent Network) is an AI ecosystem developed by Mohammed Rafeez over approximately 9 months. The project was built using AI-assisted development — architecture designed by the founder, implemented with assistance from Claude (Anthropic), GPT (OpenAI), Grok, and verified using Mistral via Ollama.
-
+Sherin (Secure and Hashed Emotional Real-Time Intelligent Network) is a complete AI ecosystem 
+```
 It is not a large language model. It is a knowledge-retrieval and assembly architecture designed to operate with minimal hardware requirements.
-
+```
 ---
 
 ## What Has Been Built (Verified)
